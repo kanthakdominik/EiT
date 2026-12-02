@@ -1,8 +1,8 @@
 # EiT Roadmap — Elektronika i Telekomunikacja od podstaw do dyplomu
 
-**Wersja do czytania w przeglądarce (wzory, wyszukiwarka, menu modułów): [kanthakdominik.github.io/EiT](https://kanthakdominik.github.io/EiT/)**
+**Wersja do czytania w przeglądarce (wzory, wyszukiwarka, menu modułów): [kanthakdominik.github.io/bazy-wiedzy/eit](https://kanthakdominik.github.io/bazy-wiedzy/eit/)**
 
-[← Wszystkie bazy wiedzy](https://kanthakdominik.github.io/)
+[← Wszystkie bazy wiedzy](https://kanthakdominik.github.io/bazy-wiedzy/)
 
 Otwarta, samodzielna ścieżka nauki obejmująca **pełny program kierunku Elektronika i Telekomunikacja** (poziom inżynierski, z rozszerzeniami magisterskimi). Repozytorium jest pomyślane jako darmowa alternatywa dla studiów lub jako materiał do odświeżenia wiedzy po latach.
 

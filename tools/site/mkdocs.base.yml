@@ -1,6 +1,6 @@
 # Konfiguracja strony GitHub Pages. Menu (nav) dopisuje tools/build_site.py.
 site_name: EiT Roadmap — Elektronika i Telekomunikacja
-site_url: https://kanthakdominik.github.io/EiT/
+site_url: https://kanthakdominik.github.io/bazy-wiedzy/eit/
 site_description: Otwarta ścieżka nauki Elektroniki i Telekomunikacji po polsku — od podstaw do dyplomu i ścieżki magisterskiej
 repo_url: https://github.com/kanthakdominik/EiT
 repo_name: kanthakdominik/EiT
